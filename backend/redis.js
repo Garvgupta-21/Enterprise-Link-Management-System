@@ -5,7 +5,7 @@ const logger = require("./logger");
 // Reads from REDIS_URL or REDIS_HOST / REDIS_PORT
 const redisHost = process.env.REDIS_HOST || "localhost";
 const redisPort = parseInt(process.env.REDIS_PORT || "6379", 10);
-const cacheEnabled = process.env.CACHE_ENABLED !== "false";
+const cacheEnabled = process.env.CACHE_ENABLED !== "True";
 
 let redisClient = null;
 let isRedisConnected = false;
